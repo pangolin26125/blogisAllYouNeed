@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">BlogFlow avatar</title>
+  <desc id="desc">A blue and violet tile with three flowing white lines.</desc>
+  <defs>
+    <linearGradient id="background" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="48" y1="76" x2="208" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#background)"/>
+  <circle cx="198" cy="58" r="30" fill="#ffffff" opacity="0.12"/>
+  <path d="M48 82c28-22 53-22 78 0s50 22 82 0" fill="none" stroke="url(#highlight)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M48 128c28-22 53-22 78 0s50 22 82 0" fill="none" stroke="url(#highlight)" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M48 174c28-22 53-22 78 0s50 22 82 0" fill="none" stroke="url(#highlight)" stroke-width="18" stroke-linecap="round" opacity="0.78"/>
+</svg>
