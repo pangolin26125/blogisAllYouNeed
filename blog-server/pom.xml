@@ -22,7 +22,7 @@
         <java.version>17</java.version>
         <mybatis.version>3.0.3</mybatis.version>
         <jjwt.version>0.12.3</jjwt.version>
-        <hutool.version>5.8.24</hutool.version>
+        <hutool.version>5.8.48</hutool.version>
         <qiniu.version>7.19.0</qiniu.version>
     </properties>
 
